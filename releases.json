@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "updated": "2026-12-26",
+  "projects": [
+    {
+      "id": "rainkeeper",
+      "name": "Rainkeeper",
+      "version": "1.0.1",
+      "path": "downloads/Rainkeeper-v1.0.1.mcaddon",
+      "bytes": 9738,
+      "sha256": "fe981d6e4db7270eebff8fcccfa8a9e749bf74130d65dc8c15761fc94807bbba",
+      "status": "experimental-beta",
+      "testing": "Native registration, interaction, timed clearing and natural weather cycle verified."
+    },
+    {
+      "id": "navigation",
+      "name": "Tactical Navigation",
+      "version": "1.0.5",
+      "path": "downloads/Tactical-Navigation-v1.0.5.mcaddon",
+      "bytes": 217584,
+      "sha256": "d207d0816b39b1a1ca2b449bd2743dad0213c808210f97d5f766c97b47aa2354",
+      "status": "experimental-beta",
+      "testing": "Native compass/minimap rendered. Competing HUDs may conflict."
+    },
+    {
+      "id": "marketplace",
+      "name": "Slllky Marketplace",
+      "version": "0.1.1",
+      "path": "downloads/Slllky-Marketplace-v0.1.1.mcaddon",
+      "bytes": 46763,
+      "sha256": "269cd4b79bee273fb01522c77be51774bd6a5d251b726a6dfd19a3c318555ae5",
+      "status": "experimental-beta",
+      "testing": "Native purchases, wallet persistence and icon catalog verified. Multiplayer transfer pending. Optional overlay may conflict."
+    },
+    {
+      "id": "famil",
+      "name": "Nat’s Familiars",
+      "version": "1.4.1",
+      "path": "downloads/Nats-Familiars-v1.4.1.mcaddon",
+      "bytes": 2807793,
+      "sha256": "ad70b729f8b3a0ac7c1dbfcd34a767c6fe091ccafbd93995d5f18a1177388b4c",
+      "status": "experimental-beta",
+      "testing": "161 offline tests; native import and existing Skull preserved. Defense and remaining feature retests pending."
+    },
+    {
+      "id": "loot",
+      "name": "Renewing Loot Chests",
+      "version": "1.3.5",
+      "path": "downloads/Renewing-Loot-Chests-v1.3.5.mcaddon",
+      "bytes": 177845,
+      "sha256": "e19eeff0cde02b876c3f3a1ec1b46fb8aa93289c52fb8e626d7ae656f6e558a1",
+      "status": "experimental-beta",
+      "testing": "Original standalone base. Early glow OFF. Native compatibility and conversion pending."
+    },
+    {
+      "id": "guide",
+      "name": "Addon Guide",
+      "status": "private-testing",
+      "version": "1.0.0"
+    },
+    {
+      "id": "recipe",
+      "name": "Recipe Lens",
+      "status": "in-development",
+      "version": "0.2"
+    },
+    {
+      "id": "allova",
+      "name": "Allova Gen 1",
+      "status": "in-development"
+    }
+  ]
+}
