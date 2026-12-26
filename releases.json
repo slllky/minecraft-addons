@@ -55,14 +55,22 @@
     {
       "id": "guide",
       "name": "Addon Guide",
-      "status": "private-testing",
-      "version": "1.0.0"
+      "version": "1.0.1",
+      "path": "downloads/Addon-Guide-Public-v1.0.1.mcaddon",
+      "bytes": 26155,
+      "sha256": "4a3625bf4921617880906341c4d3d1e764ea960934533e058f5f1dbb89a46c36",
+      "status": "experimental-beta",
+      "testing": "Native NPC, catalog, one-emerald trade and 44-page book verified. Four original guides, five volumes, 169 pages. Do not combine with personal edition."
     },
     {
       "id": "recipe",
       "name": "Recipe Lens",
-      "status": "in-development",
-      "version": "0.2"
+      "version": "0.2.2",
+      "path": "downloads/Recipe-Lens-Public-v0.2.2.mcaddon",
+      "bytes": 156679,
+      "sha256": "6e9d06ded4c8d89b6a5aae5d55f56fa011c5d1ce4b2361a182b15ea244c0ed53",
+      "status": "experimental-beta",
+      "testing": "Compatibility edition. Native item, search, correct pickaxe recipe and ingredient icon list verified. 1,965 indexed records; no hover or true 3x3 icon grid. No private overlay. Do not combine with personal edition."
     },
     {
       "id": "allova",
