@@ -1,13 +1,16 @@
 # Slllky Games Minecraft Addons
 
-Independent Minecraft Bedrock addon development and release hub.  
+Independent Minecraft Bedrock addon development and release hub.
 Website: https://slllky.github.io/minecraft-addons/
 
-The first public experimental beta is Rainkeeper v1.0.1. It targets Bedrock 1.26.70 or newer and has passed 21 offline simulations and native Bedrock 1.26.71 server block/item registration with zero content errors. The Creative client inventory retest is still pending; use a copy of your world.
+## Public standalone betas
+- [Rainkeeper v1.0.1](downloads/Rainkeeper-v1.0.1.mcaddon) — actual native registration, interaction, timed clearing and natural weather cycle verified.
+- [Tactical Navigation v1.0.5](downloads/Tactical-Navigation-v1.0.5.mcaddon) — actual compass and minimap seen in native multiplayer; competing HUDs can conflict.
+- [Slllky Marketplace v0.1.1](downloads/Slllky-Marketplace-v0.1.1.mcaddon) — 1,518 purchasable items; native icon grids, actual purchases and wallet persistence, ordinary and boss rewards verified. Optional graphical overlay; multiplayer payments need native retesting.
 
-**Rainkeeper weather setting:** Rainkeeper takes over the vanilla Weather Cycle setting while active. Before activating it, record your world’s previous Weather Cycle setting. After deactivating Rainkeeper, restore that previous setting if normal weather does not resume.
+Test the experimental builds on a backup world. Rainkeeper takes over vanilla Weather Cycle while active; record the previous setting and restore it after deactivation if needed.
 
-Other original projects are under private testing. Community addons are linked to their original creators, not redistributed. No third-party modified archives are in this repository.
+Nat’s Familiars, Renewing Loot Chests, Addon Guide, Recipe Lens, and Allova Gen 1 remain in private testing or development. Community addons are linked to their original creators, not redistributed. No third-party modified archives or private compatibility bundle are hosted here.
 
 ## Support
 Open an issue with game version, platform, exact addon version, steps to reproduce and sanitized Content Log. Do not include account information, credentials or private world saves.
