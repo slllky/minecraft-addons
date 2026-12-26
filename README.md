@@ -1,2 +1,13 @@
-# minecraft-addons
-Official Slllky Games Minecraft Bedrock add-ons, release notes, installation guides and community credits.
+# Slllky Games Minecraft Addons
+
+Independent Minecraft Bedrock addon development and release hub.  
+Website: https://slllky.github.io/minecraft-addons/
+
+The first public experimental beta is Rainkeeper v1.0.0. It targets Bedrock 1.26.70 or newer and has passed offline simulation, API type and asset checks. Client testing is still pending; use a copy of your world.
+
+Other original projects are under private testing. Community addons are linked to their original creators, not redistributed. No third-party modified archives are in this repository.
+
+## Support
+Open an issue with game version, platform, exact addon version, steps to reproduce and sanitized Content Log. Do not include account information, credentials or private world saves.
+
+Minecraft is a trademark of Mojang/Microsoft. This independent project is not affiliated with them.
