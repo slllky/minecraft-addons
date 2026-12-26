@@ -35,12 +35,13 @@
     {
       "id": "famil",
       "name": "Nat’s Familiars",
-      "version": "1.4.1",
-      "path": "downloads/Nats-Familiars-v1.4.1.mcaddon",
-      "bytes": 2807793,
-      "sha256": "ad70b729f8b3a0ac7c1dbfcd34a767c6fe091ccafbd93995d5f18a1177388b4c",
+      "version": "1.4.2",
+      "path": "downloads/Nats-Familiars-v1.4.2.mcaddon",
+      "bytes": 2815205,
+      "sha256": "d3cb8967673f43289fd5b3117e95c5428ee0867cc828eda0636570352cac7e53",
       "status": "experimental-beta",
-      "testing": "161 offline tests; native import and existing Skull preserved. Defense and remaining feature retests pending."
+      "testing": "Original-only: 60 sourced sounds (five for each of 12 companions). 161 offline tests; native 26.71 smoke: existing Skull preserved and attack event accepted. Audible playback/listening and other feature-specific retests pending.",
+      "credits": "credits/nats-familiars-v1.4.2-sounds.txt"
     },
     {
       "id": "loot",

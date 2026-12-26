@@ -50,7 +50,7 @@
 
 <nav class="index" aria-label="Slllky originals">
   <a href="#rainkeeper"><b>Rainkeeper</b><span>v1.0.1 · Experimental beta</span></a>
-  <a href="#famil"><b>Nat’s Familiars</b><span>v1.4.1 · Experimental beta</span></a>
+  <a href="#famil"><b>Nat’s Familiars</b><span>v1.4.2 · Experimental beta</span></a>
   <a href="#navigation"><b>Tactical Navigation</b><span>v1.0.5 · Beta download</span></a>
   <a href="#loot"><b>Renewing Loot Chests</b><span>v1.3.5 · Experimental beta</span></a>
   <a href="#marketplace"><b>Marketplace</b><span>v0.1.1 · Beta download</span></a>
@@ -69,7 +69,7 @@
   <p>Seven standalone public betas. Back up your world before installing; some features still need native testing.</p>
   <div class="download-list">
     <a href="downloads/Rainkeeper-v1.0.1.mcaddon" download><b>Rainkeeper</b><span>v1.0.1 · 9.7 KB</span><strong aria-hidden="true">↓</strong></a>
-    <a href="downloads/Nats-Familiars-v1.4.1.mcaddon" download><b>Nat’s Familiars</b><span>v1.4.1 · 2.81 MB</span><strong aria-hidden="true">↓</strong></a>
+    <a href="downloads/Nats-Familiars-v1.4.2.mcaddon" download><b>Nat’s Familiars</b><span>v1.4.2 · 2.81 MB</span><strong aria-hidden="true">↓</strong></a>
     <a href="downloads/Renewing-Loot-Chests-v1.3.5.mcaddon" download><b>Renewing Loot Chests</b><span>v1.3.5 · 178 KB</span><strong aria-hidden="true">↓</strong></a>
     <a href="downloads/Tactical-Navigation-v1.0.5.mcaddon" download><b>Tactical Navigation</b><span>v1.0.5 · 218 KB</span><strong aria-hidden="true">↓</strong></a>
     <a href="downloads/Slllky-Marketplace-v0.1.1.mcaddon" download><b>Slllky Marketplace</b><span>v0.1.1 · 47 KB</span><strong aria-hidden="true">↓</strong></a>
@@ -114,20 +114,21 @@
   <img class="art" src="assets/art/familiars-1680.webp" srcset="assets/art/familiars-840.webp 840w, assets/art/familiars-1680.webp 1680w" sizes="(max-width: 860px) 100vw, 60vw" width="1680" height="1200" loading="lazy"
     alt="Illustration of a cosy hatchery: twelve patterned eggs on two shelves and a goldfish companion floating above its broken shell.">
   <div class="copy">
-    <p class="status open">Experimental beta <span>v1.4.1</span></p>
+    <p class="status open">Experimental beta <span>v1.4.2</span></p>
     <h3>Nat’s Familiars</h3>
     <p class="subtitle">Find a companion. Grow together.</p>
     <ul>
       <li>12 variants, up to 5 active companions</li>
       <li>XP upgrades up to level 50; storage and recall</li>
-      <li>Individual attacks, hunger, feeding and creature cries</li>
+      <li>Individual attacks, hunger and feeding; 60 distinct sourced cries</li>
       <li>Familiar Wand to switch alternate palettes, including Allova shiny colors</li>
     </ul>
-    <a class="button" download href="downloads/Nats-Familiars-v1.4.1.mcaddon">Download .mcaddon ↓</a><p class="fine">2.81 MB · test a backup world</p>
+    <a class="button" download href="downloads/Nats-Familiars-v1.4.2.mcaddon">Download .mcaddon ↓</a><p class="fine">2.81 MB · test a backup world</p>
     <details>
       <summary>How it works</summary>
       <p>Craft a familiar egg, summon a companion and use its management options to sit, follow, feed or store it. Upgrade through the XP station.</p>
-      <p>The latest beta supports releasing familiars, storing eggs, alternate palettes and hunger care. v1.4.1 improves defense from neutral mobs that attack the owner. 161 offline tests passed; native import and an existing Skull save were verified. Actual defense behavior and the XP transaction, Goldfish movement and Wand retests remain pending.</p>
+      <p>The latest beta retains the original twelve companions and replaces all 60 cries with sourced sound effects and field recordings: attack, two idle cues, hungry and happy for each familiar. Existing gameplay, save IDs and sound triggers are unchanged. All 161 offline regression tests passed. The native 26.71 smoke test confirmed an existing Skull survived the upgrade and its attack sound event was accepted; actual audible playback and listening quality remain unverified. Defense, XP transactions, Goldfish movement and Wand feature retests also remain pending.</p>
+      <p><a href="credits/nats-familiars-v1.4.2-sounds.txt">Sound sources and license credits (CC0/public domain)</a>. This standalone original-only release does not include any private build.</p>
     </details>
     <p class="fine">Illustration: one egg for each of the 12 variants. Egg patterns are artistic, not in-game designs.</p>
   </div>
@@ -263,6 +264,7 @@
     </article>
     <article class="log"><p class="status open">Beta <span>26 Dec 2026</span></p><h3>Tactical Navigation 1.0.5</h3><p>Added 150 and 250 block coverage to 25, 50, 100 and 200. Actual compass and minimap displayed in native Bedrock multiplayer.</p><p><a download href="downloads/Tactical-Navigation-v1.0.5.mcaddon">Download beta ↓</a></p><details><summary>File integrity</summary><code>SHA-256: d207d0816b39b1a1ca2b449bd2743dad0213c808210f97d5f766c97b47aa2354</code></details></article>
     <article class="log"><p class="status open">Beta <span>26 Dec 2026</span></p><h3>Slllky Marketplace 0.1.1</h3><p>Native icon catalog, search, purchase, wallet persistence and boss coin rewards passed. CurseForge listing submitted; moderation pending. The downloadable standalone beta includes an optional graphical overlay.</p><p><a href="downloads/Slllky-Marketplace-v0.1.1.mcaddon" download>Download beta ↓</a></p><details><summary>File integrity</summary><code>SHA-256: 269cd4b79bee273fb01522c77be51774bd6a5d251b726a6dfd19a3c318555ae5</code></details></article>
+    <article class="log"><p class="status open">Experimental beta <span>26 Dec 2026</span></p><h3>Nat's Familiars 1.4.2</h3><p>60 sourced creature sounds, five unique cues for each of the twelve original companions. 161 offline tests passed; native existing Skull preservation and attack sound-event registration verified. Audible playback and listening tests remain pending.</p><p><a download href="downloads/Nats-Familiars-v1.4.2.mcaddon">Download beta</a> &middot; <a href="credits/nats-familiars-v1.4.2-sounds.txt">Sound credits</a></p><details><summary>File integrity</summary><code>SHA-256: d3cb8967673f43289fd5b3117e95c5428ee0867cc828eda0636570352cac7e53</code></details></article>
     <article class="log"><p class="status open">Experimental beta <span>26 Dec 2026</span></p><h3>Nat’s Familiars 1.4.1</h3><p>Neutral-mob owner defense, alternate palettes, Familiar Wand and larger Mini Warden. 161 offline tests passed; native import and existing Skull preservation verified; feature-specific native retests remain pending.</p><p><a download href="downloads/Nats-Familiars-v1.4.1.mcaddon">Download beta ↓</a></p><details><summary>File integrity</summary><code>SHA-256: ad70b729f8b3a0ac7c1dbfcd34a767c6fe091ccafbd93995d5f18a1177388b4c</code></details></article>
     <article class="log"><p class="status open">Experimental beta <span>26 Dec 2026</span></p><h3>Renewing Loot Chests 1.3.5</h3><p>Base addon with stricter eligibility checks. Early glow is disabled; native conversion/compatibility and the reported native crash remain unconfirmed. No third-party structure or companion pack included.</p><p><a download href="downloads/Renewing-Loot-Chests-v1.3.5.mcaddon">Download beta ↓</a></p><details><summary>File integrity</summary><code>SHA-256: e19eeff0cde02b876c3f3a1ec1b46fb8aa93289c52fb8e626d7ae656f6e558a1</code></details></article>
     <article class="log"><p class="status open">Experimental beta <span>26 Dec 2026</span></p><h3>Addon Guide 1.0.1</h3><p>Public edition: four authored guides, five volumes and 169 pages. Native guide NPC, catalog, one-emerald trade and actual 44-page written book verified in an isolated world.</p><p><a download href="downloads/Addon-Guide-Public-v1.0.1.mcaddon">Download beta ↓</a></p><details><summary>File integrity</summary><code>SHA-256: 4a3625bf4921617880906341c4d3d1e764ea960934533e058f5f1dbb89a46c36</code></details></article>

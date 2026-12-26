@@ -1,0 +1,79 @@
+# Nat’s Familiars – sourced non-music creature cries
+
+60 event-specific cues, existing sound IDs retained. Source crops, high/low pass, silence edges, gain balancing and layered foley where indicated. All external clips are retrieved from their original CC0 or public-domain file pages. No music, no copied commercial game audio.
+
+Runtime triggers and sound registrations are unchanged. These sources are used in the standalone original-only v1.4.2 add-on.
+
+- rubberduck — CC0 1.0: https://opengameart.org/content/80-cc0-creature-sfx
+- rubberduck — CC0 1.0: https://opengameart.org/content/80-cc0-rpg-sfx
+- rubberduck — CC0 1.0: https://opengameart.org/content/80-cc0-creture-sfx-2
+- congusbongus — CC0 1.0: https://opengameart.org/content/bones-rattle
+- Ogrebane — CC0 1.0: https://opengameart.org/content/monster-sound-effects-pack
+- BMacZero — CC0 1.0: https://opengameart.org/content/bubble-sound-effects
+- EZduzziteh — CC0 1.0: https://opengameart.org/content/squish-sounds-effects
+- G McGrane — Public domain (author dedication): https://commons.wikimedia.org/wiki/File:American_Goldfinch.ogg
+- U.S. Fish and Wildlife Service — Public domain (U.S. federal work): https://commons.wikimedia.org/wiki/File:30goldfinch.ogg
+- pauliuw — CC0 1.0: https://opengameart.org/content/dog-sounds
+- faxcorp — CC0 1.0: https://opengameart.org/content/electricity-game-sound-pack
+
+## Event-level provenance
+- cherub / attack: rubberduck / cute_04.ogg (CC0 1.0); rubberduck / item_gem_01.ogg (CC0 1.0); 0.568 s; source URL above.
+- cherub / idle_a: rubberduck / cute_02.ogg (CC0 1.0); 0.521 s; source URL above.
+- cherub / idle_b: rubberduck / cute_07.ogg (CC0 1.0); 0.3419 s; source URL above.
+- cherub / hungry: rubberduck / cute_03.ogg (CC0 1.0); 0.6605 s; source URL above.
+- cherub / happy: rubberduck / cute_09.ogg (CC0 1.0); rubberduck / item_gem_03.ogg (CC0 1.0); 0.618 s; source URL above.
+- pixie / attack: rubberduck / bug_05.ogg (CC0 1.0); rubberduck / spell_01.ogg (CC0 1.0); 0.6081 s; source URL above.
+- pixie / idle_a: rubberduck / bug_11.ogg (CC0 1.0); 0.2569 s; source URL above.
+- pixie / idle_b: rubberduck / bug_09.ogg (CC0 1.0); 0.3066 s; source URL above.
+- pixie / hungry: rubberduck / bug_07.ogg (CC0 1.0); rubberduck / bug_06.ogg (CC0 1.0); 0.6023 s; source URL above.
+- pixie / happy: rubberduck / alien_11.ogg (CC0 1.0); rubberduck / item_gem_02.ogg (CC0 1.0); 0.3316 s; source URL above.
+- wyvern / attack: rubberduck / monster_05.ogg (CC0 1.0); rubberduck / spell_fire_03.ogg (CC0 1.0); 1.415 s; source URL above.
+- wyvern / idle_a: rubberduck / breath.ogg (CC0 1.0); 0.4533 s; source URL above.
+- wyvern / idle_b: rubberduck / monster_11.ogg (CC0 1.0); 0.2937 s; source URL above.
+- wyvern / hungry: rubberduck / monster_13.ogg (CC0 1.0); 0.5232 s; source URL above.
+- wyvern / happy: rubberduck / roar_03.ogg (CC0 1.0); rubberduck / breath_02.ogg (CC0 1.0); 0.5636 s; source URL above.
+- skull / attack: rubberduck / weird_01.ogg (CC0 1.0); congusbongus / 0.ogg (CC0 1.0); congusbongus / 6.ogg (CC0 1.0); 0.4284 s; source URL above.
+- skull / idle_a: congusbongus / 1.ogg (CC0 1.0); congusbongus / 5.ogg (CC0 1.0); 0.3628 s; source URL above.
+- skull / idle_b: congusbongus / 8.ogg (CC0 1.0); congusbongus / 3.ogg (CC0 1.0); congusbongus / 9.ogg (CC0 1.0); 0.3937 s; source URL above.
+- skull / hungry: rubberduck / weird_03.ogg (CC0 1.0); congusbongus / 4.ogg (CC0 1.0); 0.4939 s; source URL above.
+- skull / happy: rubberduck / weird_09.ogg (CC0 1.0); congusbongus / 2.ogg (CC0 1.0); congusbongus / 7.ogg (CC0 1.0); 0.3667 s; source URL above.
+- mini_wither / attack: Ogrebane / monster-6.wav (CC0 1.0); rubberduck / monster_01.ogg (CC0 1.0); 0.9322 s; source URL above.
+- mini_wither / idle_a: Ogrebane / monster-4.wav (CC0 1.0); 0.4633 s; source URL above.
+- mini_wither / idle_b: Ogrebane / monster-5.wav (CC0 1.0); 0.4426 s; source URL above.
+- mini_wither / hungry: rubberduck / weird_06.ogg (CC0 1.0); 0.6828 s; source URL above.
+- mini_wither / happy: Ogrebane / monster-10.wav (CC0 1.0); rubberduck / weird_08.ogg (CC0 1.0); 0.6778 s; source URL above.
+- duskling / attack: rubberduck / roar_04.ogg (CC0 1.0); rubberduck / attack_02.ogg (CC0 1.0); 0.8025 s; source URL above.
+- duskling / idle_a: rubberduck / monster_08.ogg (CC0 1.0); 0.4264 s; source URL above.
+- duskling / idle_b: rubberduck / monster_15.ogg (CC0 1.0); 0.4314 s; source URL above.
+- duskling / hungry: rubberduck / monster_12.ogg (CC0 1.0); 0.5878 s; source URL above.
+- duskling / happy: rubberduck / roar_05.ogg (CC0 1.0); rubberduck / monster_10.ogg (CC0 1.0); 0.8722 s; source URL above.
+- hushling / attack: rubberduck / monster_04.ogg (CC0 1.0); rubberduck / stomp_01.ogg (CC0 1.0); 1.0748 s; source URL above.
+- hushling / idle_a: rubberduck / grunt_06.ogg (CC0 1.0); 0.4883 s; source URL above.
+- hushling / idle_b: rubberduck / grunt_07.ogg (CC0 1.0); 0.8055 s; source URL above.
+- hushling / hungry: rubberduck / monster_07.ogg (CC0 1.0); 0.7427 s; source URL above.
+- hushling / happy: rubberduck / grunt_09.ogg (CC0 1.0); 0.4633 s; source URL above.
+- goldfish / attack: BMacZero / bubble-sound-effects__bubbles-loop2-amp.wav (CC0 1.0), range 0.65–1.45 seconds; 0.8442 s; source URL above.
+- goldfish / idle_a: BMacZero / bubble-sound-effects__bubbles-single1.wav (CC0 1.0); 0.3635 s; source URL above.
+- goldfish / idle_b: BMacZero / bubble-sound-effects__bubbles-single3.wav (CC0 1.0); 0.4455 s; source URL above.
+- goldfish / hungry: BMacZero / bubble-sound-effects__bubbles-loop1-amp.wav (CC0 1.0), range 1.8–2.56 seconds; 0.6479 s; source URL above.
+- goldfish / happy: BMacZero / bubble-sound-effects__bubbles-single2.wav (CC0 1.0); rubberduck / burble_02.ogg (CC0 1.0); 0.8777 s; source URL above.
+- gobstolem / attack: rubberduck / stones_03.ogg (CC0 1.0); rubberduck / grunt_01.ogg (CC0 1.0); 0.7727 s; source URL above.
+- gobstolem / idle_a: rubberduck / stones_01.ogg (CC0 1.0); 0.5381 s; source URL above.
+- gobstolem / idle_b: rubberduck / item_stone_03.ogg (CC0 1.0); 0.4264 s; source URL above.
+- gobstolem / hungry: rubberduck / stones_02.ogg (CC0 1.0); rubberduck / grunt_02.ogg (CC0 1.0); 0.8041 s; source URL above.
+- gobstolem / happy: rubberduck / stones_04.ogg (CC0 1.0); rubberduck / item_stone_04.ogg (CC0 1.0); 0.4916 s; source URL above.
+- gloop / attack: rubberduck / slime_02.ogg (CC0 1.0); EZduzziteh / squish-sounds-effects__squishsplat_impact.mp3 (CC0 1.0); 0.4284 s; source URL above.
+- gloop / idle_a: rubberduck / slime_03.ogg (CC0 1.0); 0.3536 s; source URL above.
+- gloop / idle_b: EZduzziteh / squish-sounds-effects__squish_04.mp3 (CC0 1.0); 0.2967 s; source URL above.
+- gloop / hungry: rubberduck / slime_05.ogg (CC0 1.0); EZduzziteh / squish-sounds-effects__squish_06.mp3 (CC0 1.0); 0.588 s; source URL above.
+- gloop / happy: rubberduck / slime_08.ogg (CC0 1.0); EZduzziteh / squish-sounds-effects__squishpop.mp3 (CC0 1.0); 0.4733 s; source URL above.
+- leafinch / attack: G McGrane / wiki-American_Goldfinch.ogg (Public domain (author dedication)), range 4.22–5.19 seconds; 1.035 s; source URL above.
+- leafinch / idle_a: U.S. Fish and Wildlife Service / wiki-30goldfinch.ogg (Public domain (U.S. federal work)), range 0.0–0.63 seconds; 0.6841 s; source URL above.
+- leafinch / idle_b: U.S. Fish and Wildlife Service / wiki-30goldfinch.ogg (Public domain (U.S. federal work)), range 6.72–7.2 seconds; 0.4942 s; source URL above.
+- leafinch / hungry: G McGrane / wiki-American_Goldfinch.ogg (Public domain (author dedication)), range 1.17–1.78 seconds; 0.6721 s; source URL above.
+- leafinch / happy: U.S. Fish and Wildlife Service / wiki-30goldfinch.ogg (Public domain (U.S. federal work)), range 7.22–8.21 seconds; 1.055 s; source URL above.
+- canergy / attack: pauliuw / Dog Bark 1.wav (CC0 1.0); faxcorp / electricity-game-sound-pack__hit.wav (CC0 1.0), range 0.05–0.7 seconds; 0.7721 s; source URL above.
+- canergy / idle_a: pauliuw / Dog Bark 3.wav (CC0 1.0); faxcorp / electricity-game-sound-pack__crackleelectricityloop.wav (CC0 1.0); 0.4136 s; source URL above.
+- canergy / idle_b: pauliuw / Dog 1.wav (CC0 1.0), range 6.09–6.42 seconds; faxcorp / electricity-game-sound-pack__snaploop.wav (CC0 1.0), range 1.15–1.63 seconds; 0.5971 s; source URL above.
+- canergy / hungry: pauliuw / Sad Dog 1.wav (CC0 1.0), range 0.85–1.64 seconds; faxcorp / electricity-game-sound-pack__powerdown.wav (CC0 1.0), range 0.2–0.8 seconds; 0.8421 s; source URL above.
+- canergy / happy: pauliuw / Dog 2.wav (CC0 1.0), range 0.31–0.72 seconds; faxcorp / electricity-game-sound-pack__powerup.wav (CC0 1.0), range 0.07–0.83 seconds; 0.9421 s; source URL above.

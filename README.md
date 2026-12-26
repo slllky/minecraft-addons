@@ -8,7 +8,7 @@ Website: https://slllky.github.io/minecraft-addons/
 - [Tactical Navigation v1.0.5](downloads/Tactical-Navigation-v1.0.5.mcaddon) — actual compass and minimap seen in native multiplayer; competing HUDs can conflict.
 - [Slllky Marketplace v0.1.1](downloads/Slllky-Marketplace-v0.1.1.mcaddon) — 1,518 purchasable items; native icon grids, actual purchases and wallet persistence, ordinary and boss rewards verified. Optional graphical overlay; multiplayer payments need native retesting.
 
-- [Nat’s Familiars v1.4.1](downloads/Nats-Familiars-v1.4.1.mcaddon) — 161 offline tests; native import and existing Skull preservation confirmed. Neutral-mob defense and remaining feature-specific native tests pending.
+- [Nat's Familiars v1.4.2](downloads/Nats-Familiars-v1.4.2.mcaddon) - original-only, 60 sourced creature cries (five per companion). 161 offline tests; existing Skull survived native 26.71 smoke test and the attack sound event was accepted. Audible playback and listening quality remain unverified. [Sound credits](credits/nats-familiars-v1.4.2-sounds.txt). [Previous beta](downloads/Nats-Familiars-v1.4.1.mcaddon).
 - [Renewing Loot Chests v1.3.5](downloads/Renewing-Loot-Chests-v1.3.5.mcaddon) — standalone original base only, early glow OFF. Compatibility and conversion need native retesting; the reported crash is not confirmed fixed.
 
 - [Addon Guide v1.0.1](downloads/Addon-Guide-Public-v1.0.1.mcaddon) — four original guides, five volumes, 169 pages. Native NPC, catalog, one-emerald trade and 44-page written book verified.
