@@ -14,6 +14,8 @@ Website: https://slllky.github.io/minecraft-addons/
 - [Addon Guide v1.0.1](downloads/Addon-Guide-Public-v1.0.1.mcaddon) — four original guides, five volumes, 169 pages. Native NPC, catalog, one-emerald trade and 44-page written book verified.
 - [Recipe Lens v0.2.2](downloads/Recipe-Lens-Public-v0.2.2.mcaddon) — 1,965 indexed recipe records; native item, search, correct pickaxe recipe and ingredient icon list verified. Compatibility menu only: no true inventory hover, no 3×3 item-icon grid and no private visual overlay.
 
+- [Slllky Music Player v0.1.2](downloads/Slllky-Music-Player-v0.1.2.mcaddon) - player only, no songs bundled. Native headset/controller, catalogue, pause/resume, next track and unequip reset verified; audible playback and two-client isolation remain pending. [Local authorized music-pack builder](downloads/Slllky-Music-Pack-Builder-v0.1.2.zip).
+
 Do not activate the public Guide or Recipe Lens beside the corresponding personal edition. Their pack IDs are separate but their game content IDs overlap. Recipe Lens cannot automatically read arbitrary addon recipes, and its Nat’s Familiars recipe snapshot is v1.3.3.
 
 Test the experimental builds on a backup world. Rainkeeper takes over vanilla Weather Cycle while active; record the previous setting and restore it after deactivation if needed.

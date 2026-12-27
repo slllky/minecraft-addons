@@ -74,6 +74,17 @@
       "testing": "Compatibility edition. Native item, search, correct pickaxe recipe and ingredient icon list verified. 1,965 indexed records; no hover or true 3x3 icon grid. No private overlay. Do not combine with personal edition."
     },
     {
+      "id": "music",
+      "name": "Slllky Music Player",
+      "version": "0.1.2",
+      "path": "downloads/Slllky-Music-Player-v0.1.2.mcaddon",
+      "bytes": 102650,
+      "sha256": "4798cb0bfd2eb01e24411205221fb33e4d5f571647f21c66b3c690aa9eb872b9",
+      "status": "experimental-beta",
+      "testing": "Original player only; no songs bundled. Native helmet/controller, 85-track catalogue, track selection, pause/resume, next and unequip reset verified. Audible playback and multiplayer isolation pending.",
+      "optional_builder": "downloads/Slllky-Music-Pack-Builder-v0.1.2.zip"
+    },
+    {
       "id": "allova",
       "name": "Allova Gen 1",
       "status": "in-development"
