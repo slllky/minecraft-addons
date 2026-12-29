@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "projects": [
     {
       "id": "rainkeeper",
@@ -83,6 +83,17 @@
       "status": "experimental-beta",
       "testing": "Original player only; no songs bundled. Native helmet/controller, 85-track catalogue, track selection, pause/resume, next and unequip reset verified. Audible playback and multiplayer isolation pending.",
       "optional_builder": "downloads/Slllky-Music-Pack-Builder-v0.1.2.zip"
+    },
+    {
+      "id": "adrian",
+      "name": "Adrian’s Modpack",
+      "version": "0.2.13",
+      "path": "https://www.curseforge.com/minecraft-bedrock/addons/adrians-modpack/download/10714131",
+      "listing": "https://www.curseforge.com/minecraft-bedrock/addons/adrians-modpack/files/10714131",
+      "bytes": 1106707,
+      "sha256": "6ab0c9dab26ae468bd8204cb80c659bd5e0fb724e08fb822a9be09c7c5511d4f",
+      "status": "public-beta",
+      "testing": "Native solo mounted land and water jumps, water remount, release cancellation and persistence, sword casts and hunger costs verified; continuous moving water jumps and multiplayer pending."
     },
     {
       "id": "allova",
