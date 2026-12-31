@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "projects": [
     {
       "id": "rainkeeper",
@@ -94,6 +94,17 @@
       "sha256": "6ab0c9dab26ae468bd8204cb80c659bd5e0fb724e08fb822a9be09c7c5511d4f",
       "status": "public-beta",
       "testing": "Native solo mounted land and water jumps, water remount, release cancellation and persistence, sword casts and hunger costs verified; continuous moving water jumps and multiplayer pending."
+    },
+    {
+      "id": "dimension-pocket",
+      "name": "Dimension Pocket",
+      "version": "0.3.4",
+      "path": "https://www.curseforge.com/minecraft-bedrock/addons/dimension-pocket/download/10723636",
+      "listing": "https://www.curseforge.com/minecraft-bedrock/addons/dimension-pocket/files/10723636",
+      "bytes": 39469,
+      "sha256": "0795edd186bce4829c06c5283640ebb9772cef1c3904b1791990686a456212fe",
+      "status": "public-beta",
+      "testing": "Native solo snowy return, existing-room blocks and stored items, same-identity upgrade and save/rejoin verified; multiplayer and Realm isolation pending."
     },
     {
       "id": "allova",
